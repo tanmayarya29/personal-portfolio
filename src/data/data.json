@@ -8,7 +8,7 @@
     "name": "Tanmay Mishra",
     "email": "tanmayarya29@gmail.com",
     "description": "I am a backend software engineer at Visa in Bengaluru, building event-driven microservices for global payment systems with Java, Vert.x, PostgreSQL, Kafka, Hazelcast and Kubernetes. Before that, at Fiserv, I built a multi-agent LLM assistant integrated with Git, JIRA and Confluence, and moved backend services from Java 8 to Java 17. I have 3+ years of experience in distributed systems, CI/CD and applying AI to developer tooling, and I also work with Python and React.",
-    "resumeLink": "https://drive.google.com/file/d/1W1WMhI1n9aj6GrEiNhdKoZb5-i3W7O35/view?usp=sharing",
+    "resumeLink": "/Tanmay_Mishra_Resume.pdf",
     "skills": [
       "Java",
       "Spring Boot",
