@@ -157,7 +157,7 @@
       "duration": "June 2025 - Present",
       "technologies": ["Java", "Vert.x", "PostgreSQL", "Hazelcast", "Apache Kafka", "Kubernetes"],
       "tasks": ["Build event-driven microservices for global payment systems"],
-      "achievements": ["Cut deployment time by 40% by automating migration workflows"]
+      "achievements": ["Automated migration workflows, reducing manual work and deployment time"]
     },
     {
       "company": "Fiserv",
