@@ -5,15 +5,15 @@ import CurrentlyPlaying from "../components/CurrentlyPlaying";
 
 const introduction = {
   title: "Hi, My name is",
-  name: "Tanmay",
+  name: "Tanmay Mishra",
   designations: [
     "Software Engineer",
-    "Full Stack Developer",
-    "Machine Learning Enthusiast",
-    "Technology Enthusiast",
+    "Backend Engineer",
+    "Distributed Systems",
+    "AI Engineering",
   ],
   description:
-    "I am a Software Engineer based in India. I have a passion for web development and love to create for web and mobile devices. I am a self-taught developer and I love to learn new things and technologies.",
+    "I am a backend software engineer at Visa in Bengaluru, building event-driven microservices for global payment systems with Java, Vert.x, PostgreSQL, Kafka and Kubernetes. I also build with GenAI and LLM agents.",
 };
 
 const Home = () => {
@@ -101,6 +101,7 @@ const Home = () => {
             {title}
           </Typography>
           <Typography
+            component="h1"
             sx={{
               fontSize: "3rem",
               fontWeight: "bold",

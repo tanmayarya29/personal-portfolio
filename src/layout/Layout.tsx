@@ -1,4 +1,5 @@
-import { Outlet } from "react-router-dom";
+import { useEffect } from "react";
+import { Outlet, useLocation } from "react-router-dom";
 import Header from "./Header";
 import { Stack } from "@mui/material";
 import Left from "../components/Left";
@@ -15,6 +16,11 @@ const Layout = (props: LayoutProps) => {
     theme,
     toggleTheme,
   };
+  const { pathname } = useLocation();
+  useEffect(() => {
+    const page = { "/work": "Work", "/about": "About", "/education": "Education", "/contact": "Contact" }[pathname];
+    document.title = page ? `${page} | Tanmay Mishra` : "Tanmay Mishra | Backend Software Engineer, Bengaluru";
+  }, [pathname]);
   return (
     <Stack
       direction="column"
