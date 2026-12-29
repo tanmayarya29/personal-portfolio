@@ -3,7 +3,7 @@ import aboutData from "../data/data.json";
 
 const data = {
   title: "Get in touch",
-  subtitle: "I am available for freelance work. Connect with me via email:",
+  subtitle: "Connect with me via email:",
   email: aboutData.about.email,
 };
 

@@ -7,9 +7,19 @@
   "about": {
     "name": "Tanmay Mishra",
     "email": "tanmayarya29@gmail.com",
-    "description": "As a software developer with expertise in React JS, I am passionate about exploring the vast ocean of technology. My enthusiasm for artificial intelligence and machine learning fuels my drive to continuously expand my knowledge and skills. As a quick learner, I enjoy tackling new challenges and finding creative solutions to complex problems.In addition to my technical skills, I am also a competitive coder with a passion for staying up-to-date with the latest coding trends and technologies. Whether working on individual projects or collaborating with a team, I am committed to delivering high-quality results that exceed expectations.If you're looking for a skilled and driven software developer with a passion for exploring the frontiers of technology, look no further than my profile. Let's connect and explore the possibilities together.",
+    "description": "I am a backend software engineer at Visa in Bengaluru, building event-driven microservices for global payment systems with Java, Vert.x, PostgreSQL, Kafka, Hazelcast and Kubernetes. Before that, at Fiserv, I built a multi-agent LLM assistant integrated with Git, JIRA and Confluence, and moved backend services from Java 8 to Java 17. I have 3+ years of experience in distributed systems, CI/CD and applying AI to developer tooling, and I also work with Python and React.",
     "resumeLink": "https://drive.google.com/file/d/1W1WMhI1n9aj6GrEiNhdKoZb5-i3W7O35/view?usp=sharing",
     "skills": [
+      "Java",
+      "Spring Boot",
+      "Vert.x",
+      "Microservices",
+      "Distributed systems",
+      "Apache Kafka",
+      "PostgreSQL",
+      "Kubernetes",
+      "Docker",
+      "AWS",
       "React",
       "Node",
       "MongoDB",
@@ -125,7 +135,7 @@
       "grade": "8.5"
     },
     {
-      "degree": "Heigher Secondary",
+      "degree": "Higher Secondary",
       "major": "Science",
       "university": "Rawal convent school",
       "date": "2019",
@@ -142,9 +152,17 @@
 
   "works": [
     {
+      "company": "Visa",
+      "position": "Software Engineer",
+      "duration": "June 2025 - Present",
+      "technologies": ["Java", "Vert.x", "PostgreSQL", "Hazelcast", "Apache Kafka", "Kubernetes"],
+      "tasks": ["Build event-driven microservices for global payment systems"],
+      "achievements": ["Cut deployment time by 40% by automating migration workflows"]
+    },
+    {
       "company": "Fiserv",
-      "position": "Technology - Analyst Program 1",
-      "duration": "July 2023 - Present",
+      "position": "Technology Analyst Program",
+      "duration": "July 2023 - June 2025",
       "technologies": [
         "React",
         "Bash",
